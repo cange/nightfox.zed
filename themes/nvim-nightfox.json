@@ -2999,7 +2999,7 @@
         "modified": "#ac5402",
         "panel.background": "#e4dcd400",
         "panel.focused_border": "#a4c1c2E3",
-        "panel.overlay_background": "#f6f2ee",
+        "panel.overlay_background": "#e4dcd4",
         "panel.overlay_hover": "#e7d2be",
         "players": [
           {
@@ -3365,7 +3365,7 @@
         "modified": "#ea9d34",
         "panel.background": "#ebe5df00",
         "panel.focused_border": "#b8ceceE3",
-        "panel.overlay_background": "#faf4ed",
+        "panel.overlay_background": "#ebe5df",
         "panel.overlay_hover": "#d0d8d8",
         "players": [
           {

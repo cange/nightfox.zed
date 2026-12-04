@@ -119,8 +119,9 @@ function M._theme_colors(pal, spec, background_appearance)
     ["panel.indent_guide"] = AS_NONE,
     ["panel.indent_guide_active"] = AS_NONE,
     ["panel.indent_guide_hover"] = AS_NONE,
-    -- Sticky entries scroll over other rows, so keep them opaque. Blurred panels are transparent over the bg1 app background.
-    ["panel.overlay_background"] = background_appearance == "opaque" and spec.bg0 or spec.bg1,
+    -- Sticky entries scroll over other rows, so keep them opaque. A blurred panel is bg1 over the desktop, which barely
+    -- shifts dark themes but darkens light ones toward bg0.
+    ["panel.overlay_background"] = (background_appearance == "opaque" or pal.meta.light) and spec.bg0 or spec.bg1,
     ["panel.overlay_hover"] = spec.sel0,
     ["pane.focused_border"] = AS_NONE,
     -- Border
