@@ -119,8 +119,10 @@ function M._theme_colors(pal, spec, background_appearance)
     ["panel.indent_guide"] = AS_NONE,
     ["panel.indent_guide_active"] = AS_NONE,
     ["panel.indent_guide_hover"] = AS_NONE,
-    ["panel.overlay_background"] = alpha(spec.bg0, a.MAX),
-    ["panel.overlay_hover"] = AS_NONE,
+    -- Sticky entries scroll over other rows, so keep them opaque. A blurred panel is bg1 over the desktop, which barely
+    -- shifts dark themes but darkens light ones toward bg0.
+    ["panel.overlay_background"] = (background_appearance == "opaque" or pal.meta.light) and spec.bg0 or spec.bg1,
+    ["panel.overlay_hover"] = spec.sel0,
     ["pane.focused_border"] = AS_NONE,
     -- Border
     border = alpha(spec.bg2, a.HIGH), -- Border color. Used for most borders, is usually a high contrast color.

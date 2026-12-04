@@ -71,7 +71,8 @@
         "modified": "#dbc074",
         "panel.background": "#131a24FF",
         "panel.focused_border": "#3c5372FF",
-        "panel.overlay_background": "#131a24FF",
+        "panel.overlay_background": "#131a24",
+        "panel.overlay_hover": "#2b3b51",
         "players": [
           {
             "background": "#81b29aE3",
@@ -436,7 +437,8 @@
         "modified": "#ac5402",
         "panel.background": "#e4dcd4FF",
         "panel.focused_border": "#a4c1c2FF",
-        "panel.overlay_background": "#e4dcd4FF",
+        "panel.overlay_background": "#e4dcd4",
+        "panel.overlay_hover": "#e7d2be",
         "players": [
           {
             "background": "#396847E3",
@@ -801,7 +803,8 @@
         "modified": "#ea9d34",
         "panel.background": "#ebe5dfFF",
         "panel.focused_border": "#b8ceceFF",
-        "panel.overlay_background": "#ebe5dfFF",
+        "panel.overlay_background": "#ebe5df",
+        "panel.overlay_hover": "#d0d8d8",
         "players": [
           {
             "background": "#618774E3",
@@ -1166,7 +1169,8 @@
         "modified": "#f6c177",
         "panel.background": "#191726FF",
         "panel.focused_border": "#63577dFF",
-        "panel.overlay_background": "#191726FF",
+        "panel.overlay_background": "#191726",
+        "panel.overlay_hover": "#433c59",
         "players": [
           {
             "background": "#a3be8cE3",
@@ -1531,7 +1535,8 @@
         "modified": "#ebcb8b",
         "panel.background": "#232831FF",
         "panel.focused_border": "#4f6074FF",
-        "panel.overlay_background": "#232831FF",
+        "panel.overlay_background": "#232831",
+        "panel.overlay_hover": "#3e4a5b",
         "players": [
           {
             "background": "#a3be8cE3",
@@ -1896,7 +1901,8 @@
         "modified": "#fda47f",
         "panel.background": "#0f1c1eFF",
         "panel.focused_border": "#425e5eFF",
-        "panel.overlay_background": "#0f1c1eFF",
+        "panel.overlay_background": "#0f1c1e",
+        "panel.overlay_hover": "#293e40",
         "players": [
           {
             "background": "#7aa4a1E3",
@@ -2261,7 +2267,8 @@
         "modified": "#08bdba",
         "panel.background": "#0c0c0cFF",
         "panel.focused_border": "#525253FF",
-        "panel.overlay_background": "#0c0c0cFF",
+        "panel.overlay_background": "#0c0c0c",
+        "panel.overlay_hover": "#2a2a2a",
         "players": [
           {
             "background": "#25be6aE3",
@@ -2626,7 +2633,8 @@
         "modified": "#dbc074",
         "panel.background": "#131a2400",
         "panel.focused_border": "#3c5372E3",
-        "panel.overlay_background": "#131a24E3",
+        "panel.overlay_background": "#192330",
+        "panel.overlay_hover": "#2b3b51",
         "players": [
           {
             "background": "#81b29a8C",
@@ -2991,7 +2999,8 @@
         "modified": "#ac5402",
         "panel.background": "#e4dcd400",
         "panel.focused_border": "#a4c1c2E3",
-        "panel.overlay_background": "#e4dcd4E3",
+        "panel.overlay_background": "#e4dcd4",
+        "panel.overlay_hover": "#e7d2be",
         "players": [
           {
             "background": "#3968478C",
@@ -3356,7 +3365,8 @@
         "modified": "#ea9d34",
         "panel.background": "#ebe5df00",
         "panel.focused_border": "#b8ceceE3",
-        "panel.overlay_background": "#ebe5dfE3",
+        "panel.overlay_background": "#ebe5df",
+        "panel.overlay_hover": "#d0d8d8",
         "players": [
           {
             "background": "#6187748C",
@@ -3721,7 +3731,8 @@
         "modified": "#f6c177",
         "panel.background": "#19172600",
         "panel.focused_border": "#63577dE3",
-        "panel.overlay_background": "#191726E3",
+        "panel.overlay_background": "#232136",
+        "panel.overlay_hover": "#433c59",
         "players": [
           {
             "background": "#a3be8c8C",
@@ -4086,7 +4097,8 @@
         "modified": "#ebcb8b",
         "panel.background": "#23283100",
         "panel.focused_border": "#4f6074E3",
-        "panel.overlay_background": "#232831E3",
+        "panel.overlay_background": "#2e3440",
+        "panel.overlay_hover": "#3e4a5b",
         "players": [
           {
             "background": "#a3be8c8C",
@@ -4451,7 +4463,8 @@
         "modified": "#fda47f",
         "panel.background": "#0f1c1e00",
         "panel.focused_border": "#425e5eE3",
-        "panel.overlay_background": "#0f1c1eE3",
+        "panel.overlay_background": "#152528",
+        "panel.overlay_hover": "#293e40",
         "players": [
           {
             "background": "#7aa4a18C",
@@ -4816,7 +4829,8 @@
         "modified": "#08bdba",
         "panel.background": "#0c0c0c00",
         "panel.focused_border": "#525253E3",
-        "panel.overlay_background": "#0c0c0cE3",
+        "panel.overlay_background": "#161616",
+        "panel.overlay_hover": "#2a2a2a",
         "players": [
           {
             "background": "#25be6a8C",
